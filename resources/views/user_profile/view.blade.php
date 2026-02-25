@@ -4,8 +4,7 @@
 
 @section('content')
     {{-- Include custom CSS if you have it, otherwise standard Tailwind works --}}
-    @vite(['resources/css/user_profile/style.css'])
-
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
     <div class="min-h-screen flex flex-col bg-gray-100">
         
         <div class="flex-1 w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 px-4 sm:px-6 lg:px-8 py-10">
